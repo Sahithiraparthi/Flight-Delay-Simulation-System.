@@ -1,90 +1,62 @@
-# my-project
 
-# Real-Time Flight Delay Prediction
+# Flight Delay Simulation System
 
 ## Overview
-This project focuses on predicting real-time flight delays using machine learning techniques. It integrates real-time data sources such as weather conditions, air traffic, and airport operations to provide accurate flight delay forecasts. This system aims to improve operational efficiency for airlines, enhance the passenger experience, and optimize overall flight management.
 
----
+A web-based academic project designed to simulate flight delay information through an interactive user interface using Node.js and WebSockets.
 
 ## Features
 
-### Admin Module
-- Manage system users (Admin, Client, Passenger)
-- Monitor system performance and accuracy
-- Manage datasets and real-time data feeds
-- Retrain machine learning models
-- Generate system reports and logs
+- Automatically generated flight numbers.
+- Simulated flight delays ranging from 0 to 120 minutes.
+- Automatic data updates every 5 seconds.
+- Display of flight numbers, delay durations and timestamps.
+- Dynamic updates without manual page refresh.
 
-### User (Passenger) Module
-- Search flights by date, origin, destination, and airline
-- Receive real-time flight delay predictions
-- Get notifications for delays or cancellations
-- Access historical flight delay patterns
-- Interactive dashboard for flight status and predictions
+## Technologies Used
 
-### Client (Airline/Staff) Module
-- Manage and update flight schedules
-- Notify airline staff about potential delays
-- Real-time display of weather, flight, and delay data
-- Access performance reports and system statistics
-- Collect passenger feedback to improve the system
+- HTML5
+- CSS3
+- JavaScript
+- Node.js
+- WebSockets
 
----
+## Data Source
 
-## System Diagrams
-- **Class Diagram:** Illustrates the structure and relationships between system components
-- **Use Case Diagram:** Defines the interactions between users and the system
-- **Activity Diagram:** Describes the workflow and processes within the system
+The application uses randomly generated simulated flight data containing three attributes:
 
----
+- Flight number
+- Delay duration
+- Timestamp
 
-## Testing
-Testing ensures the system meets functional and user expectations:
-- Functional Testing
-- System Testing
-- User Acceptance Testing
-- Test Cases designed for various modules
+## Implementation Results
 
----
+- Configured 12 simulated flight updates per minute.
+- Generated delay values within a range of 0–120 minutes.
+- Enabled continuous client-server communication using WebSockets.
+
+## How to Run
+
+1. Clone the repository.
+2. Install Node.js.
+3. Run `npm install`.
+4. Run `node server.js`.
+5. Open `http://localhost:3000` in your browser.
 
 ## Limitations
-- Dependent on data quality (e.g., weather, flight status)
-- Cannot predict sudden events like emergencies or last-minute weather changes
-- Requires high computing power for real-time operations
-- High infrastructure setup costs
-- Possible overfitting if trained on limited or localized data
 
----
+- Uses simulated data rather than live aviation data.
+- Does not currently implement a trained machine learning model.
 
-## Future Scope
-- Integration with airport and airline infrastructure
-- Enhanced accuracy through advanced ML techniques (e.g., deep learning)
-- Incorporation of diverse real-time data sources like:
-  - Live weather updates
-  - Air traffic patterns
-  - Satellite imagery
-  - Aircraft telemetry
-- Smarter crew scheduling, gate assignments, and baggage handling
-- Reduction of overall delay impacts
+## Future Enhancements
 
----
+- Integration with flight and weather APIs.
+- Historical flight dataset analysis.
+- Machine learning-based delay prediction.
+- Flight search and notification features.
 
-## Conclusion
-This system offers real-time flight delay predictions, assisting passengers and airlines with informed decision-making. It enhances passenger satisfaction, improves operational efficiency, and helps airlines reduce costs associated with delays.
+## Academic Project
 
----
+Sreyas Institute of Engineering and Technology
 
-**Under the guidance of:**  
-*Dr. S. Sridhar Reddy, Assistant Professor*  
-
----
-
-## Institution
-**Sreyas Institute of Engineering and Technology**  
-- Approved by AICTE  
-- Affiliated to JNTUH  
-- NAAC-A Grade Accredited  
-- NBA Accredited (CSE, ECE & ME)  
-- ISO 9001:2015 Certified  
-
+Computer Science and Engineering | 2025
