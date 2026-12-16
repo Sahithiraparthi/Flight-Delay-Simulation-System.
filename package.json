@@ -1,5 +1,14 @@
+
 {
-  "dependencies": {
-    "ws": "^8.18.2"
-  }
+    "name": "flight-delay-simulation-system",
+    "version": "1.0.0",
+    "description": "Web-based flight delay simulation using Node.js and WebSockets",
+    "main": "server.js",
+    "scripts": {
+        "start": "node server.js"
+    },
+    "dependencies": {
+        "ws": "^8.18.2"
+    }
 }
+
